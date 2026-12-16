@@ -1,0 +1,8 @@
+{
+  "name": "Warisan Tanah Deli",
+  "description": "Cerutu Lokal Berkelas",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

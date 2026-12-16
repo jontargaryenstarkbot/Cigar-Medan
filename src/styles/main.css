@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "DM Mono";
+  src: url("/assets/fonts/DMMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #0b0a09;
+  --color-basalt: #13110f;
+  --color-umber: #1c1915;
+  --color-parchment: #f4efe6;
+  --color-ash: #b8aea1;
+  --color-smoke: #857b6f;
+  --color-deli-gold: #c89b54;
+  --color-deli-gold-bright: #dfba7a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0a09;
+    color: #f4efe6;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0b0a09;
+    color: #f4efe6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  :focus-visible {
+    outline: 2px solid #c89b54;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
